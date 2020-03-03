@@ -2,7 +2,7 @@ Welcome to the chessbot wiki!
 
 ## WARNING
 
-Currently it is very possible that by using this you will be banned. This is under heavy development, and this warning will be removed when you can use this without being banned.
+**Currently it is very possible that by using this you will be banned.** This is under heavy development, and **this warning will be removed when you can use this without being banned.**
 
 ## About
 
