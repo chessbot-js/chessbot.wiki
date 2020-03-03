@@ -10,7 +10,7 @@ Chessbot is a bot that helps you win on Chess.com and Lichess. Currently it is s
 
 ## Features
 
-- [ ] Play on Chess.com and Lichess
-- [ ] Interactive suggestions to find the best move
+- [X] Play on Chess.com and Lichess
+- [X] Interactive suggestions to find the best move
 - [ ] (COMING SOON) Leverage the power of Stockfish
 - [ ] (COMING SOON) Discreet popups to avoid being banned
